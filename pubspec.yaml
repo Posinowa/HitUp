@@ -20,7 +20,7 @@ dependencies:
 
   # Firebase client services only — NO custom backend / NO Cloud Functions
   firebase_core: ^4.15.0
-  firebase_auth: ^6.7.0
+  firebase_auth: ^6.7.1
   cloud_firestore: ^6.10.0
   firebase_analytics: ^12.6.0
   firebase_crashlytics: ^5.4.0
